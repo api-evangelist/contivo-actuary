@@ -64,21 +64,40 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Contivo Actuary provides a Machine-Callable Platform (MCP) that streams access to a curated knowledge base of 225 Chinese insurance‑regulation documents, including actuarial rules, product development guidelines, negative lists, solvency standards, and investment‑management policies. The service is unauthenticated, read‑only, and integrates with AI assistants such as Claude, Cursor, Codex, Kimi, Zhipu, Dify, Kouzi, and WorkBuddy, enabling one‑line configuration for rapid retrieval of regulatory content.
+Contivo Actuary provides a streamable, read‑only MCP service delivering a knowledge‑base of 225 Chinese insurance‑regulation documents, including actuarial rules, product development guidelines, negative lists, solvency standards, and investment management policies. The service is accessible via simple HTTP GET requests and integrates with AI assistants such as Claude, Cursor, Codex, Kimi, Zhipu, Dify, Kouzi, and WorkBuddy, enabling rapid retrieval of regulatory content for actuarial analysis and compliance workflows.
 
-**Areas:** Company · Insurance · Regulation · Actuarial · KnowledgeBase
+**Areas:** Company · Insurance · Actuarial · Regulation · KnowledgeBase
 
 ## Contivo Actuary on APIs.io
 
 Everything profiled for Contivo Actuary is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/contivo-actuary/](https://apis.io/providers/contivo-actuary/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
-- [Contivo Actuary MCP](https://apis.io/apis/contivo-actuary/contivo-actuary-mcp/) — Contivo 精算师：《精算制度汇编5.0》225份中国保险监管文件的检索与原文服务：按关键词返回相关文件、要点、关键数字、发文字号与效力状态。
+- [Contivo Actuary MCP](https://apis.io/apis/contivo-actuary/contivo-actuary-mcp/) — Read‑only MCP service providing search over Chinese insurance‑regulation documents.
+- [Contivo Actuary API](https://apis.io/apis/contivo-actuary/contivo-actuary-api/) — Contivo Actuary API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-04); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [PostV1AgentsConnectRequest](https://apis.io/schemas/contivo-actuary/contivo-actuary-post-v1-agents-connect-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Contivo Actuary Context](https://apis.io/jsonld/contivo-actuary/contivo-actuary-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Contivo Actuary API Rules](https://apis.io/rules/contivo-actuary/contivo-actuary-rules/)
 
 #### Security (1)
 
@@ -95,22 +114,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 5.4** — minimal · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 28.5** — thin · rubric 0.30.0 · scored 2026-12-04
 
 | Facet | Score |
 |---|---|
-| Discoverability | 60.0 |
-| Contract quality | 0.0 |
-| Contract governance | 0.0 |
+| Discoverability | 68.3 |
+| Contract quality | 48.4 |
+| Contract governance | 79.1 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 9.5 |
 | Access clarity | 0.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 17.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
+| Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
@@ -130,14 +149,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Insurance
+**Regulatory alignment 4.4** — Insurance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/contivo-actuary/](https://apis.io/providers/contivo-actuary/).
 
